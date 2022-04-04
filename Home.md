@@ -3,3 +3,11 @@
 ### Målepind : [Se målepind](https://github.com/MikkelFiltenborg/Studieteknik/wiki/M%C3%A5lepind)
 
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
+
+![1](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%201.png)
+![2](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%202.png)
+![3](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%203.png)
+![4](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%204.png)
+![5](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%205.png)
+![6](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%206.png)
+![7](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%207.png)
