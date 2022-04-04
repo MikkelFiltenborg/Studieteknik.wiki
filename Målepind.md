@@ -1,4 +1,4 @@
-# Læringsmål #
+# Læringsmål
 
 1. Eleven opnår viden om og forståelse for centrale teorier og metoder
 indenfor de studieteknikker, der vil være som studerende på
