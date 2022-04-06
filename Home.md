@@ -2,7 +2,13 @@
 
 ### Målepind : [Se målepind](https://github.com/MikkelFiltenborg/Studieteknik/wiki/M%C3%A5lepind)
 
+##
+
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
+
+##
+
+### Billeder af Mark Down opgaver.
 
 ![1](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%201.png)
 ![2](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%202.png)
@@ -12,6 +18,10 @@
 ![6](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%206.png)
 ![7](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%207.png)
 
+##
+
 ### [To do list](https://github.com/MikkelFiltenborg/Studieteknik/projects/1?add_cards_query=is%3Aopen)
 
-### [Planlægning af projekter](link her)
+#
+
+### [Planlægning af projekter](https://github.com/MikkelFiltenborg/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
