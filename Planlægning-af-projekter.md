@@ -1,4 +1,4 @@
-# Agil v Vandfaldmodellen
+# Agil vs Vandfaldmodellen
 
 #### Spørgsmål.
 Er det brug for vandfaldmodellen eller V-modellen når man har Agil, hvis der er, hvornår er det så bedst at bruge?
