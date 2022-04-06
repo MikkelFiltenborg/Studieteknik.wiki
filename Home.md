@@ -12,6 +12,6 @@
 ![6](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%206.png)
 ![7](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/MD%207.png)
 
-### To do list : [To do list](https://github.com/MikkelFiltenborg/Studieteknik/projects/1?add_cards_query=is%3Aopen)
+### [To do list](https://github.com/MikkelFiltenborg/Studieteknik/projects/1?add_cards_query=is%3Aopen)
 
-### Planlægning af projekter : [Projekt planlægning](link her)
+### [Planlægning af projekter](link her)
