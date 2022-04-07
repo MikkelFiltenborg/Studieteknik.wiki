@@ -38,5 +38,5 @@
 
 ### Use case
 
-![Use case 1](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/Use%20case%201.png(
+![Use case 1](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/Use%20case%201.png)
 ![Use case 2](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/Use%20case%202.png)
