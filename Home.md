@@ -22,6 +22,21 @@
 
 ### [To do list](https://github.com/MikkelFiltenborg/Studieteknik/projects/1?add_cards_query=is%3Aopen)
 
-#
+##
 
 ### [Planlægning af projekter](https://github.com/MikkelFiltenborg/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
+
+##
+
+### Wireframe
+![Wireframe](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/wireframe.png)
+
+### Mockup
+![Mockup](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/Mockup.png)
+
+##
+
+### Use case
+
+![Use case 1](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/Use%20case%201.png(
+![Use case 2](https://github.com/MikkelFiltenborg/Studieteknik/blob/main/Use%20case%202.png)
